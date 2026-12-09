@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jyra Dane J. Montiza — BSIT Portfolio &amp; CV</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="grid-backdrop" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#overview" class="brand" data-route="overview">
+        <span class="brand-mark">▲</span>
+        <span class="brand-text">jyra.dev</span>
+        <span class="vercel-pill">Vercel / Hosted</span>
+      </a>
+
+      <nav class="nav-pills" aria-label="Primary Navigation">
+        <button class="nav-btn active" data-route="overview" type="button">Overview</button>
+        <button class="nav-btn" data-route="cv" type="button">CV / Credentials</button>
+        <button class="nav-btn" data-route="projects" type="button">Projects</button>
+        <button class="nav-btn" data-route="contact" type="button">Contact</button>
+      </nav>
+
+      <div class="topbar-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" title="Toggle Theme" aria-label="Toggle color theme">
+          <span id="theme-icon">☀️</span>
+        </button>
+        <button id="mobile-menu-btn" class="icon-btn mobile-only" type="button" aria-label="Toggle Menu">☰</button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobile-drawer" class="mobile-drawer hidden">
+      <button class="nav-btn active" data-route="overview" type="button">Overview</button>
+      <button class="nav-btn" data-route="cv" type="button">CV / Credentials</button>
+      <button class="nav-btn" data-route="projects" type="button">Projects</button>
+      <button class="nav-btn" data-route="contact" type="button">Contact</button>
+    </div>
+  </header>
+
+  <main class="container main-shell">
+    <!-- ==================== VIEW 1: OVERVIEW / HOME ==================== -->
+    <section id="view-overview" class="view-section active">
+      <div class="hero-bento">
+        <div class="hero-copy card">
+          <div class="status-chip">
+            <span class="pulse-dot"></span>
+            <span>BSIT Graduate • University of Northwestern Mindanao (UNM)</span>
+          </div>
+          <h1 class="hero-title">
+            Jyra Dane J. <span class="serif-accent">Montiza</span>
+          </h1>
+          <p class="hero-subtitle">
+            Bachelor of Science in Information and Technology graduate from University of Northwestern Mindanao (UNM). Combining frontline administrative precision with modern CSS styling and interactive JavaScript web applications.
+          </p>
+
+          <div class="hero-cta-row">
+            <button class="btn-primary" data-route="cv" type="button">Explore Full CV</button>
+            <button class="btn-secondary" data-route="projects" type="button">Launch Interactive Apps →</button>
+          </div>
+
+          <div class="hero-meta-strip">
+            <div class="meta-item">
+              <span class="meta-label">Location</span>
+              <span class="meta-val">Mahayag, Zamboanga del Sur</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Email</span>
+              <span class="meta-val">jyradanem@gmail.com</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Phone</span>
+              <span class="meta-val">09518378264</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Exact Uncropped Portrait Card -->
+        <aside class="hero-portrait-card card">
+          <div class="portrait-frame">
+            <img
+              id="hero-profile-img"
+              class="profile-photo"
+              src="profile.png.jpg"
+              alt="Jyra Dane J. Montiza formal studio portrait"
+            />
+          </div>
+          <div class="portrait-caption">
+            <div>
+              <strong>Jyra Dane J. Montiza</strong>
+              <span>BSIT • UNM Labuyo, Tangub City</span>
+            </div>
+            <label class="upload-pill" title="Replace profile photo locally">
+              Swap Photo
+              <input id="photo-upload-input" type="file" accept="image/*" hidden />
+            </label>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Bento Metrics Strip -->
+      <div class="metrics-grid">
+        <div class="metric-card card">
+          <span class="metric-kicker">Academic Track</span>
+          <strong class="metric-value">BSIT (2024–2028)</strong>
+          <p class="metric-desc">University of Northwestern Mindanao (UNM) — Graduated</p>
+        </div>
+        <div class="metric-card card">
+          <span class="metric-kicker">Certifications</span>
+          <strong class="metric-value">5 Seminars</strong>
+          <p class="metric-desc">Leadership Boot Camp, Digital Literacy, Communication &amp; Service Excellence</p>
+        </div>
+        <div class="metric-card card">
+          <span class="metric-kicker">Field Experience</span>
+          <strong class="metric-value">Municipal Hall</strong>
+          <p class="metric-desc">Summer Office Assistant at Mahayag Municipal Hall (May 2024)</p>
+        </div>
+        <div class="metric-card card">
+          <span class="metric-kicker">Separate App Suite</span>
+          <strong class="metric-value">3 Live Apps</strong>
+          <p class="metric-desc">Precision Calculator, Rock Paper Scissors Arena &amp; Cyber Flappy Bird</p>
+        </div>
+      </div>
+
+      <!-- Featured Apps Quick Launcher -->
+      <div class="section-header-row">
+        <div>
+          <span class="eyebrow">Modular Web Apps</span>
+          <h2>Interactive Projects Showcase</h2>
+        </div>
+        <button class="btn-ghost" data-route="projects" type="button">View All Projects →</button>
+      </div>
+
+
+        <article class="preview-card card">
+          <div class="preview-icon">🐦</div>
+          <h3>Cyber Flappy Bird</h3>
+          <p>HTML5 Canvas 60fps arcade game with progressive speed scaling and local high-score persistence.</p>
+          <a class="btn-outline link-btn" href="https://jyradanem-hub.github.io/flappy-bird/">Play Flappy Bird ↗</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 2: CV / CREDENTIALS ==================== -->
+    <section id="view-cv" class="view-section">
+      <div class="cv-toolbar no-print">
+        <div>
+          <span class="eyebrow">Official Record</span>
+          <h2>Curriculum Vitae &amp; Credentials</h2>
+        </div>
+        <button id="print-cv-btn" class="btn-primary" type="button">🖨️ Print / Save PDF CV</button>
+      </div>
+
+      <div class="cv-sheet card">
+        <!-- CV Top Banner -->
+        <div class="cv-header">
+          <div class="cv-portrait-box">
+            <img
+              id="cv-profile-img"
+              class="profile-photo"
+              src="profile.png.jpg"
+              alt="Jyra Dane J. Montiza CV portrait"
+            />
+          </div>
+
+          <div class="cv-title-block">
+            <span class="cv-doc-tag">CURRICULUM VITAE</span>
+            <h1>Jyra Dane J. Montiza</h1>
+            <p class="cv-role">Bachelor of Science in Information and Technology (Graduated) • University of Northwestern Mindanao (UNM)</p>
+
+            <div class="cv-contact-grid">
+              <div><strong>Address:</strong> Purok 4, Poblacion Mahayag Zamboanga del Sur</div>
+              <div><strong>Phone:</strong> 09518378264</div>
+              <div><strong>E-mail:</strong> jyradanem@gmail.com</div>
+              <div><strong>Job Status:</strong> None</div>
+            </div>
+          </div>
+        </div>
+
+        <hr class="cv-divider" />
+
+        <!-- Personal Data -->
+        <div class="cv-block">
+          <h3 class="cv-section-title">Personal Data</h3>
+          <div class="personal-grid">
+            <div><span class="muted">Nationality:</span> Filipino</div>
+            <div><span class="muted">Age:</span> 20</div>
+            <div><span class="muted">Gender:</span> Female</div>
+            <div><span class="muted">Marital Status:</span> Single</div>
+            <div><span class="muted">Date of Birth:</span> March 29, 2006</div>
+            <div><span class="muted">Place of Birth:</span> Cebu City</div>
+          </div>
+        </div>
+
+        <!-- Education -->
+        <div class="cv-block">
+          <h3 class="cv-section-title">Education</h3>
+          <div class="timeline-list">
+            <div class="timeline-item">
+              <div class="timeline-period">Master's Degree</div>
+              <div class="timeline-body">
+                <strong>None</strong>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-period">Tertiary (2024–2028)</div>
+              <div class="timeline-body">
+                <strong>Bachelor of Science in Information and Technology (Graduated)</strong>
+                <p>University of Northwestern Mindanao (UNM)</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-period">Secondary (2022–2024)</div>
+              <div class="timeline-body">
+                <strong>Senior High School</strong>
+                <p>Molave Vocational Technical School</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-period">Secondary (2018–2022)</div>
+              <div class="timeline-body">
+                <strong>Junior High School</strong>
+                <p>Molave Vocational Technical School</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-period">Primary (2014–2018)</div>
+              <div class="timeline-body">
+                <strong>Elementary Education</strong>
+                <p>Mahayag Central Elementary School</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Experience -->
+        <div class="cv-block">
+          <h3 class="cv-section-title">Experience</h3>
+          <div class="timeline-list">
+            <div class="timeline-item">
+              <div class="timeline-period">May 2024</div>
+              <div class="timeline-body">
+                <strong>Summer Office Assistant — Mahayag Municipal Hall</strong>
+                <p>
+                  Performed clerical tasks, assisted citizens at the frontline, preparing basic documents, organizing office records, and coordinating with various departments for document routing and communication.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Projects Section in CV -->
+        <div class="cv-block">
+          <h3 class="cv-section-title">Projects</h3>
+          <div class="cv-projects-grid">
+            <div class="cv-proj-item">
+              <div class="cv-proj-head">
+                <strong>BSIT Developer Portfolio &amp; Interactive CV</strong>
+                <button class="mini-launch-btn no-print" data-route="overview" type="button">Overview ↗</button>
+              </div>
+              <p>Multi-page portfolio and printable Curriculum Vitae built with semantic HTML5, responsive CSS Grid/Flexbox, and modular JavaScript.</p>
+            </div>
+
+            <div class="cv-proj-item">
+              <div class="cv-proj-head">
+                <strong>Precision Scientific &amp; Standard Calculator</strong>
+                <a class="mini-launch-btn link-btn no-print" href="../Games/calculator.html">Launch ↗</a>
+              </div>
+              <p>Standalone JavaScript calculator module supporting standard arithmetic, trigonometric operators, and live calculation history.</p>
+            </div>
+
+            <div class="cv-proj-item">
+              <div class="cv-proj-head">
+                <strong>Rock, Paper, Scissors Arena</strong>
+                <a class="mini-launch-btn link-btn no-print" href="../Games/rps.html">Launch ↗</a>
+              </div>
+              <p>Separate browser game featuring Endless and Best-of-5 match modes, win-streak counters, and animated round states.</p>
+            </div>
+
+            <div class="cv-proj-item">
+              <div class="cv-proj-head">
+                <strong>Cyber Flappy Bird (HTML5 Canvas)</strong>
+                <a class="mini-launch-btn link-btn no-print" href="../Games/flappy.html">Launch ↗</a>
+              </div>
+              <p>60fps HTML5 Canvas arcade runner with dynamic gate velocity, Web Audio sound effects, and local high-score persistence.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Training Programs -->
+        <div class="cv-block">
+          <h3 class="cv-section-title">Training Programs</h3>
+          <ul class="training-list">
+            <li>
+              <span class="training-date">September 27–28, 2025</span>
+              <div>Participated in the 2-day <strong>“BGROS BOOT CAMP: Leadership and Teambuilding Training”</strong> held at UNM, Labuyo, Tangub City.</div>
+            </li>
+            <li>
+              <span class="training-date">August 14–15, 2025</span>
+              <div>Completed the <strong>“Digital Literacy and Office Productivity Workshop”</strong> conducted at the ICT Resource Center, Ozamiz City.</div>
+            </li>
+            <li>
+              <span class="training-date">July 5, 2025</span>
+              <div>Attended the <strong>“Effective Communication and Public Speaking Seminar”</strong> at La Salle University Conference Hall, Ozamiz City.</div>
+            </li>
+            <li>
+              <span class="training-date">May 22–23, 2025</span>
+              <div>Participated in the <strong>“Mental Health Awareness and Stress Management Training”</strong> held at the Provincial Training Center, Oroquieta City.</div>
+            </li>
+            <li>
+              <span class="training-date">March 10, 2025</span>
+              <div>Joined the <strong>“Customer Service Excellence and Professional Etiquette Training”</strong> at Tangub City Human Resource Development Office.</div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Skills -->
+        <div class="cv-block">
+          <h3 class="cv-section-title">Skills</h3>
+          <div class="skills-wrap">
+            <span class="skill-chip">Communication</span>
+            <span class="skill-chip">Customer Service</span>
+            <span class="skill-chip">Teamwork</span>
+            <span class="skill-chip">Professionalism</span>
+            <span class="skill-chip">Leadership</span>
+            <span class="skill-chip">CSS</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 3: PROJECTS ==================== -->
+    <section id="view-projects" class="view-section">
+      <div class="section-header-row">
+        <div>
+          <span class="eyebrow">Separated App Modules</span>
+          <h2>Interactive Projects &amp; Games</h2>
+        </div>
+      </div>
+
+      <div class="preview-grid">
+        <article class="preview-card card">
+          <div class="preview-icon">🧮</div>
+          <h3>Precision Calculator</h3>
+          <p>Separate calculator page (`../Games/calculator.html`) with scientific functions (`sin`, `cos`, `tan`, `√`), keyboard support, and tape log.</p>
+          <a class="btn-primary link-btn" href="../Games/calculator.html">Launch Calculator →</a>
+        </article>
+
+        <article class="preview-card card">
+          <div class="preview-icon">✂️</div>
+          <h3>Rock, Paper, Scissors Arena</h3>
+          <p>Separate game page (`../Games/rps.html`) with Endless &amp; Best-of-5 series modes, win-streak tracking, and animated arena feedback.</p>
+          <a class="btn-primary link-btn" href="../Games/rps.html">Launch RPS Game →</a>
+        </article>
+
+        <article class="preview-card card">
+          <div class="preview-icon">🐦</div>
+          <h3>Cyber Flappy Bird</h3>
+          <p>Separate HTML5 Canvas game (`../Games/flappy.html`) with progressive difficulty, synthesized sound effects, and saved best scores.</p>
+          <a class="btn-primary link-btn" href="../Games/flappy.html">Launch Flappy Bird →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 4: CONTACT ==================== -->
+    <section id="view-contact" class="view-section">
+      <div class="contact-grid">
+        <div class="card contact-info-card">
+          <span class="eyebrow">Get In Touch</span>
+          <h2>Let's Connect</h2>
+          <p class="muted">
+            Available for entry-level IT positions, administrative support roles, and front-end web development projects.
+          </p>
+
+          <div class="contact-details">
+            <div class="c-row">
+              <span class="c-icon">📍</span>
+              <div>
+                <strong>Address</strong>
+                <p>Purok 4, Poblacion Mahayag Zamboanga del Sur</p>
+              </div>
+            </div>
+            <div class="c-row">
+              <span class="c-icon">✉️</span>
+              <div>
+                <strong>E-mail</strong>
+                <p>jyradanem@gmail.com</p>
+              </div>
+            </div>
+            <div class="c-row">
+              <span class="c-icon">📱</span>
+              <div>
+                <strong>Phone</strong>
+                <p>09518378264</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form id="contact-form" class="card contact-form-card">
+          <h3>Send a Direct Message</h3>
+          <label>
+            Your Name
+            <input id="sender-name" type="text" placeholder="e.g., Maria Santos" required />
+          </label>
+          <label>
+            Your Email
+            <input id="sender-email" type="email" placeholder="e.g., maria@organization.ph" required />
+          </label>
+          <label>
+            Subject
+            <input id="sender-subject" type="text" placeholder="Interview Invitation / Inquiry" required />
+          </label>
+          <label>
+            Message
+            <textarea id="sender-msg" rows="4" placeholder="Write your message for Jyra Dane J. Montiza..." required></textarea>
+          </label>
+          <button class="btn-primary" type="submit">Send Message</button>
+          <p id="contact-feedback" class="contact-feedback" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer no-print">
+    <div class="container footer-inner">
+      <span>© 2026 Jyra Dane J. Montiza • BSIT Portfolio &amp; CV</span>
+      <span class="mono">Hosted on Vercel</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
